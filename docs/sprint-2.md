@@ -2,7 +2,7 @@
 type: Sprint
 title: Sprint 2
 description: Alimentos, One Tap, estilo Mercado, avisos, lista de la compra, ubicaciones, consumo rápido, escáner, recetas, hogar, estadísticas y operaciones de GCP.
-timestamp: 2026-11-18
+timestamp: 2026-11-29
 ---
 
 # Sprint 2
@@ -260,6 +260,11 @@ almacenamiento en memoria y Google simulado:
 - Inicio de sesión con One Tap y desactivación de la selección
   automática al cerrar sesión.
 
-Pendiente de comprobar con servicios reales: One Tap con una cuenta
-de Google, las pruebas de integración contra Atlas y el despliegue
-en Cloud Run.
+## Comprobaciones con servicios reales
+
+Realizadas al cierre del sprint:
+
+- Inicio de sesión con One Tap usando una cuenta real de Google.
+- Pruebas de integración contra MongoDB Atlas
+  (`cd backend && npm run test:integracion`).
+- Recorrido completo de las funcionalidades del sprint en Cloud Run.
