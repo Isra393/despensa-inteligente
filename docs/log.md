@@ -2,10 +2,14 @@
 type: Log
 title: Cronología del proyecto
 description: Cambios integrados en main y trabajo en curso, del más reciente al más antiguo, con sus pull requests.
-timestamp: 2026-11-25
+timestamp: 2026-11-29
 ---
 
 # Cronología
+
+## 2026-11-29 — Comprobaciones del Sprint 2 con servicios reales
+
+Rama `docs/comprobaciones-sprint2`, [issue #33](https://github.com/Isra393/despensa-inteligente/issues/33). Se registran como hechas las comprobaciones que quedaban pendientes en [sprint-2.md](sprint-2.md): One Tap con una cuenta real de Google, las pruebas de integración contra Atlas y el recorrido completo en Cloud Run. RF-21 de [requisitos.md](requisitos.md) se actualiza igual. No cambia el código.
 
 ## 2026-11-25 — Actualización de la estructura del repositorio
 

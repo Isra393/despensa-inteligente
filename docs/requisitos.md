@@ -2,7 +2,7 @@
 type: Requisitos
 title: Requisitos de Despensa Inteligente
 description: Estado de cada requisito de arquitectura, funcional y de proceso, con la evidencia en el código o en GitHub.
-timestamp: 2026-11-25
+timestamp: 2026-11-29
 ---
 
 # Requisitos
@@ -44,7 +44,7 @@ Estados: **hecho** (implementado y con pruebas o comprobación), **parcial** (im
 | ID | Requisito | Estado | Evidencia |
 |---|---|---|---|
 | RF-20 | Gestión de alimentos por usuario | hecho | `/api/alimentos`; `alimentos.test.js` y `alimentosApi.test.js`. |
-| RF-21 | Google One Tap | hecho | `/api/auth/google/one-tap`; `googleOneTap.test.js`. Pendiente de comprobar con una cuenta real. |
+| RF-21 | Google One Tap | hecho | `/api/auth/google/one-tap`; `googleOneTap.test.js`. Comprobado con una cuenta real de Google. |
 | RF-22 | Estilo visual «Mercado» | hecho | `frontend/css/estilos.css`. |
 | RF-23 | Avisos de caducidad por correo | hecho | `avisos.js` y `ejecutarAvisos.js`; Cloud Scheduler en producción. |
 | RF-24 | Lista de la compra automática | hecho | `/api/lista-compra`; `listaCompra.test.js`. |
