@@ -1337,7 +1337,8 @@ button.enlace.enlace-peligro:hover {
   border-bottom: 1.5px solid #b9b0a5;
 }
 
-.barra {
+/* Solo las barras del gráfico: «.barra» a secas también es la cabecera (<header class="barra">) */
+.barras-mes .barra {
   width: min(16px, 40%);
   border-radius: 4px 4px 0 0;
 }
